@@ -26,3 +26,8 @@
 `const Web3 = require('web3');
 const urlRPC = 'https://elixir.leeduckgo.com';
 const web3 = new Web3(urlRPC);`
+## 初始化ERC721合约
+`const address = '0xf24FF3a9CF04c71Dbc94D0b566f7A27B94566cac';
+const erc721Abi = [...];
+const erc721Address = '0x962c0940d72E7Db6c9a5F81f1cA87D8DB2B82A23';
+const erc721Contract = new web3.eth.Contract(erc721Abi, erc721Address); // 初始化合约`
