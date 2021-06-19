@@ -1,1 +1,0 @@
-Necessary Development Informations.
