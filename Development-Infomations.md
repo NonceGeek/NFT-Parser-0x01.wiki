@@ -20,3 +20,9 @@
 ### 相关方法调用
 1. getEvidenceByKey(string)
 > 参数:string类型（链ID:ERC721合约地址:TokenID）  返回值：evidence存证信息
+
+# Web3.js与合约交互
+## 创建Web3实例
+`const Web3 = require('web3');
+const urlRPC = 'https://elixir.leeduckgo.com';
+const web3 = new Web3(urlRPC);`
