@@ -1,10 +1,14 @@
+# 合约管理人地址
+
+> 0xf24FF3a9CF04c71Dbc94D0b566f7A27B94566cac
+
 # 相关合约基础使用
 
 ## ERC721合约
 
 ### 合约地址
 
-0xf24FF3a9CF04c71Dbc94D0b566f7A27B94566cac
+> 0x962c0940d72E7Db6c9a5F81f1cA87D8DB2B82A23
 
 ### 合约ABI
 
