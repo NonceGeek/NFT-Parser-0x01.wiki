@@ -32,11 +32,235 @@
 
 ### 合约地址
 
-0x493275370aF3f63d9ccd10a6539435121cF4fbb9
+0xB942FA2273C7Bce69833e891BDdFd7212d2dA415
 
 ### 合约ABI
 
-[EvidenceFactoryAbi](https://www.wolai.com/5wzaagFQpXAVuBraLkJ6nj)
+```
+[
+	{
+		"constant": true,
+		"inputs": [
+			{
+				"name": "key",
+				"type": "string"
+			}
+		],
+		"name": "getEvidenceByKey",
+		"outputs": [
+			{
+				"name": "",
+				"type": "string"
+			},
+			{
+				"name": "",
+				"type": "address[]"
+			},
+			{
+				"name": "",
+				"type": "address[]"
+			}
+		],
+		"payable": false,
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"constant": false,
+		"inputs": [
+			{
+				"name": "addr",
+				"type": "address"
+			}
+		],
+		"name": "addSignatures",
+		"outputs": [
+			{
+				"name": "",
+				"type": "bool"
+			}
+		],
+		"payable": false,
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"constant": true,
+		"inputs": [
+			{
+				"name": "index",
+				"type": "uint256"
+			}
+		],
+		"name": "getSigner",
+		"outputs": [
+			{
+				"name": "",
+				"type": "address"
+			}
+		],
+		"payable": false,
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"constant": true,
+		"inputs": [
+			{
+				"name": "addr",
+				"type": "address"
+			}
+		],
+		"name": "getEvidence",
+		"outputs": [
+			{
+				"name": "",
+				"type": "string"
+			},
+			{
+				"name": "",
+				"type": "address[]"
+			},
+			{
+				"name": "",
+				"type": "address[]"
+			}
+		],
+		"payable": false,
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"constant": true,
+		"inputs": [
+			{
+				"name": "addr",
+				"type": "address"
+			}
+		],
+		"name": "verify",
+		"outputs": [
+			{
+				"name": "",
+				"type": "bool"
+			}
+		],
+		"payable": false,
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"constant": true,
+		"inputs": [],
+		"name": "getSigners",
+		"outputs": [
+			{
+				"name": "",
+				"type": "address[]"
+			}
+		],
+		"payable": false,
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"constant": false,
+		"inputs": [
+			{
+				"name": "evi",
+				"type": "string"
+			}
+		],
+		"name": "newEvidence",
+		"outputs": [
+			{
+				"name": "",
+				"type": "address"
+			}
+		],
+		"payable": false,
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"constant": false,
+		"inputs": [
+			{
+				"name": "key",
+				"type": "string"
+			},
+			{
+				"name": "evi",
+				"type": "string"
+			}
+		],
+		"name": "newEvidenceByKey",
+		"outputs": [
+			{
+				"name": "",
+				"type": "address"
+			}
+		],
+		"payable": false,
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"constant": true,
+		"inputs": [],
+		"name": "getSignersSize",
+		"outputs": [
+			{
+				"name": "",
+				"type": "uint256"
+			}
+		],
+		"payable": false,
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"name": "evidenceSigners",
+				"type": "address[]"
+			}
+		],
+		"payable": false,
+		"stateMutability": "nonpayable",
+		"type": "constructor"
+	},
+	{
+		"anonymous": false,
+		"inputs": [
+			{
+				"indexed": false,
+				"name": "addr",
+				"type": "address"
+			}
+		],
+		"name": "newEvidenceEvent",
+		"type": "event"
+	},
+	{
+		"anonymous": false,
+		"inputs": [
+			{
+				"indexed": false,
+				"name": "addr",
+				"type": "address"
+			},
+			{
+				"indexed": false,
+				"name": "key",
+				"type": "string"
+			}
+		],
+		"name": "newEvidenceEventWithKey",
+		"type": "event"
+	}
+]
+```
 
 ### 相关方法调用
 
@@ -66,7 +290,7 @@ const erc721Contract = new web3.eth.Contract(erc721Abi, erc721Address); // 初�
 ## 初始化EvidenceFactory合约
 
 ```js
-const evidenceFactoryAddress = '0x493275370aF3f63d9ccd10a6539435121cF4fbb9';  
+const evidenceFactoryAddress = '0xB942FA2273C7Bce69833e891BDdFd7212d2dA415';  
 const evidenceAbi = [...];  
 const evidenceContract = new web3.eth.Contract(evidenceAbi, evidenceFactoryAddress);
 ```
